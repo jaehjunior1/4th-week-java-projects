@@ -1,0 +1,9 @@
+public class LateralInteger{
+    
+
+    public static void main(String[] args) {
+    // The number 26, in decimal
+    int decVal = 26;
+
+    }
+}

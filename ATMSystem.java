@@ -16,6 +16,7 @@ public class ATMSystem {
         String name = scanner.nextLine();
         BankAccount currentAccount = null;
 
+        
         for (int i = 0; i < accounts.length; i++) {
             if (accounts[i].getOwnerName().equalsIgnoreCase(name)) {
                 currentAccount = accounts[i];

@@ -6,6 +6,48 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
+            "name": "TestBackward",
+            "request": "launch",
+            "mainClass": "TestBackward",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
+            "name": "Test1",
+            "request": "launch",
+            "mainClass": "Test1",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
+            "name": "Calculator",
+            "request": "launch",
+            "mainClass": "Calculator",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
+            "name": "HourDayProgram",
+            "request": "launch",
+            "mainClass": "HourDayProgram",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
+            "name": "HoursDayCalculator",
+            "request": "launch",
+            "mainClass": "HoursDayCalculator",
+            "projectName": "Present_373eadc3"
+        },
+        {
+            "type": "java",
             "name": "Variable",
             "request": "launch",
             "mainClass": "Variable",

@@ -20,9 +20,9 @@ public class Main {
     // Creating object of static nested class
     SmartHome.SecuritySystem security = new SmartHome.SecuritySystem();
 
-    // SmartHome.Alert alert;
     
-    // Anonymous clas
+    
+    // Anonymous class
 
     SmartHome.Alert alert = new SmartHome.Alert() {
         public void sendAlert() {
